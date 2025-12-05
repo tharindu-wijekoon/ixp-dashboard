@@ -1,10 +1,9 @@
 import streamlit as st
-import pandas as pd
 from streamlit_extras.grid import grid
 import plotly.express as px
 
 def render_position_status_dashboard(df):
-    st.title("Position Status Dashboard")
+    st.subheader("Position Status Dashboard")
 
     priority_order = {
         "Active Role": 1,
